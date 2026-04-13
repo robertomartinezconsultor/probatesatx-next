@@ -1,0 +1,13 @@
+{
+  "name": "ProbatesATX",
+  "short_name": "ProbatesATX",
+  "description": "Affordable Probate Attorney in San Antonio, TX",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a2540",
+  "theme_color": "#0a2540",
+  "icons": [
+    { "src": "/favicon-32x32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

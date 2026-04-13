@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Static Pages -->
+  <url><loc>https://probatesatx.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://probatesatx.com/about/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://probatesatx.com/contact/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/pricing/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/faq/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://probatesatx.com/blog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/es/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- Silo Hub Pages -->
+  <url><loc>https://probatesatx.com/probate/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://probatesatx.com/estate-planning/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://probatesatx.com/inherited-property/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+
+  <!-- Probate Services -->
+  <url><loc>https://probatesatx.com/probate/muniment-of-title/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/probate/independent-administration/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/probate/small-estate-affidavit/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/probate/affidavit-of-heirship/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/probate/determination-of-heirship/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/probate/probate-application/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/probate/inventory-appraisement/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/probate/executor-guidance/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Estate Planning Services -->
+  <url><loc>https://probatesatx.com/estate-planning/simple-will/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/estate-planning/estate-plan-bundle/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/estate-planning/living-trust/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/estate-planning/powers-of-attorney/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/estate-planning/estate-plan-review/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://probatesatx.com/estate-planning/deed-transfers/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Blog Posts -->
+  <url><loc>https://probatesatx.com/blog/how-long-probate-texas/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://probatesatx.com/blog/probate-cost-san-antonio/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://probatesatx.com/blog/uncontested-probate-texas/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://probatesatx.com/blog/probate-timeline-bexar-county/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://probatesatx.com/blog/probate-will-san-antonio/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://probatesatx.com/blog/what-happens-if-no-will-texas/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://probatesatx.com/blog/executor-duties-texas/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://probatesatx.com/blog/avoid-probate-texas/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://probatesatx.com/blog/community-property-probate-texas/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://probatesatx.com/blog/sell-inherited-house-texas/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>

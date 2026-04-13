@@ -1,26 +1,249 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* ══════════════════════════════════════════════
+   PROBATESATX — Elite Typography System
+   Sources: Harvard WCAG, Airbnb DLS, Tencent WeChat,
+   Google Material 3, Apple HIG, Bloomberg Terminal
+   ══════════════════════════════════════════════ */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Navy */
+  --color-navy: #0a2540;
+  --color-navy-light: #11314e;
+  --color-navy-medium: #1a4972;
+
+  /* Gold */
+  --color-gold: #c9a84c;
+  --color-gold-light: #dbc06a;
+  --color-gold-dark: #a08335;
+
+  /* Surfaces — Airbnb: max 3 surface tones */
+  --color-off-white: #f9f7f4;
+  --color-surface: #fafafa;
+  --color-white: #ffffff;
+
+  /* Text — Harvard WCAG AA compliant (4.5:1 minimum) */
+  --color-text: #1d1d1f;              /* Primary: 17.4:1 ratio on white */
+  --color-text-secondary: #6e6e73;    /* Secondary: 4.6:1 ratio — PASSES AA (was #86868b = 3.5:1 FAIL) */
+
+  /* Typography — Harvard: serif display + sans body */
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-body: var(--font-montserrat), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Shadows — 3 levels only (Airbnb) */
+  --shadow-sm: 0 1px 3px rgba(10, 37, 64, 0.06);
+  --shadow-md: 0 4px 16px rgba(10, 37, 64, 0.08);
+  --shadow-lg: 0 12px 40px rgba(10, 37, 64, 0.12);
+  --shadow-gold: 0 4px 20px rgba(201, 168, 76, 0.25);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ══════════════════════════════════════════════
+   BASE — Apple HIG + Harvard Accessibility
+   ══════════════════════════════════════════════ */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 56px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-size: 100%; /* 16px base — Harvard minimum */
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  font-weight: 400; /* Airbnb: 90% of text in regular weight */
+  color: var(--color-text);
+  line-height: 1.5; /* Harvard: exactly 1.5x for optimal readability */
+  background: var(--color-white);
+  -webkit-text-size-adjust: 100%;
+}
+
+::selection {
+  background: rgba(201, 168, 76, 0.15);
+  color: var(--color-navy);
+}
+
+/* ══════════════════════════════════════════════
+   TYPOGRAPHY — Airbnb Major Third Scale (1.25)
+   Base: 17px → h3: 21px → h2: 27px → h1: 33px+
+   Harvard: serif headings for credibility
+   ══════════════════════════════════════════════ */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  line-height: 1.15;
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums; /* Bloomberg: aligned numbers */
+}
+
+h1 {
+  font-size: clamp(2.0625rem, 4.5vw, 3.25rem); /* 33px → 52px */
+  font-weight: 700;
+  letter-spacing: -0.025em; /* Apple: tight tracking on display */
+}
+
+h2 {
+  font-size: clamp(1.6875rem, 3vw, 2.25rem); /* 27px → 36px */
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-size: 1.3125rem; /* 21px — major third from 17px */
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+h4 {
+  font-size: 1.0625rem; /* 17px */
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+p {
+  font-family: var(--font-body);
+  font-size: 1.0625rem; /* 17px — Apple standard body */
+  line-height: 1.5; /* Harvard standard */
+  color: var(--color-text-secondary); /* Now WCAG AA compliant */
+}
+
+small, .text-sm-body {
+  font-size: 0.875rem; /* 14px */
+  line-height: 1.43;
+}
+
+/* Bloomberg: tabular numbers for prices */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ══════════════════════════════════════════════
+   BUTTONS — Tencent: 2-4 word labels
+   Amazon: highest contrast CTA
+   Google: 44px minimum touch target
+   ══════════════════════════════════════════════ */
+.btn-apple {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  min-height: 44px; /* Google/Apple: minimum touch target */
+  transition: all 150ms ease;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+}
+
+.btn-apple:active {
+  transform: scale(0.97); /* Tencent: haptic feedback */
+}
+
+/* ══════════════════════════════════════════════
+   CARDS — Tencent: consistent 12-16px radius
+   Airbnb: 4px grid spacing
+   ══════════════════════════════════════════════ */
+.card-base {
+  border-radius: 16px; /* Tencent: consistent across site */
+  transition: all 200ms ease;
+}
+
+/* ══════════════════════════════════════════════
+   SCROLL PROGRESS — Google: performance indicator
+   ══════════════════════════════════════════════ */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-gold-dark), var(--color-gold), var(--color-gold-light));
+  z-index: 9999;
+  transition: width 0.1s linear;
+  pointer-events: none;
+}
+
+/* ══════════════════════════════════════════════
+   GOLD GRADIENT TEXT
+   ══════════════════════════════════════════════ */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #c9a84c 0%, #f0d98c 40%, #c9a84c 60%, #a08335 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ══════════════════════════════════════════════
+   ANIMATIONS
+   ══════════════════════════════════════════════ */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ══════════════════════════════════════════════
+   FOCUS — Harvard: visible focus for accessibility
+   ══════════════════════════════════════════════ */
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ══════════════════════════════════════════════
+   SECTION LABELS — Airbnb: consistent component
+   ══════════════════════════════════════════════ */
+.section-label {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-gold);
+}
+
+/* ══════════════════════════════════════════════
+   REDUCED MOTION — Harvard: accessibility requirement
+   ══════════════════════════════════════════════ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   PRINT — Bloomberg: clean print output
+   ══════════════════════════════════════════════ */
+@media print {
+  header, footer, .scroll-progress, .floating-contact, .mobile-bar, .social-proof-toast {
+    display: none !important;
+  }
+
+  body {
+    color: #000;
+    background: #fff;
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+
+  h1, h2, h3 {
+    color: #000;
+    page-break-after: avoid;
+  }
+
+  a[href]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    color: #555;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
 }
